@@ -24,3 +24,6 @@ DB_NAME=نام_دیتابیس
 DB_USER=نام_کاربری_دیتابیس
 DB_PASSWORD=رمز_عبور_دیتابیس
 ADMIN_TELEGRAM_ID=شناسه_تلگرامی_ادمن_اصلی
+
+اجرای دستور مایگریشن: python manage.py migrate
+اجرای ربات یا سرور: python bot_handlers/main_bot.py
